@@ -1,0 +1,131 @@
+import java.util.Arrays;
+
+
+
+
+public class PROG5121 {
+
+    public static void main(String[] args) {
+         String[] sentMessages = new String[0];
+         String[] disregardedMessages = new String[0];
+         String[] storedMessages = new String[0];
+         String[] messageHash = new String[0];
+         String[] messageID = new String[0];
+         
+   
+    private static class MessageInfo {
+        
+        private String messageId;
+        private String messageHash;
+        private String sender;
+        private String recipient;
+        private String content;
+        private String flag;
+
+        public Message(String id, String hash, String sender, String recipient, String content, String sent){
+            this.messageId = id;
+            this.messageHash = hash;
+            this.sender = sender;
+            this.recipient = recipient;
+            this.content = content;
+            this.flag = sent ;
+            
+        }
+        
+        public String getMessageId (){return messageId;}
+        public String getMessageHash(){return messageHash;}
+        public String getSender(){return sender; }
+        public String getRecipient(){return recipient;}
+        public String getContent(){return content;}
+
+        
+        }
+         public static void loadTestData(){
+             
+        
+            
+           String recipient;
+           String content;
+           String flag;
+       
+        // test data 1
+        messageId = addToArray(messageId, "MSG001");
+        content = addToArray(content,"Did you get the cake");
+        sender = addToArray(sender, "you");
+        recipeint = addToArray(recipient, "+27834557896");
+        flag = addToArray(flag, "sent");
+        
+        }
+        
+}
+        public void testData2(){
+            
+           String recipient;
+           String content;
+           String flag;
+
+        //test data 2 
+        messageId = addToArray(messageId, "MSG002");
+        content = addToArray(content,"where are you?You are late! I ahve asked you to be on time");
+        recipient = addToArray(recipient, "+27838884567");
+        flag = addToArray(flag,"Stored");
+        
+        public void testData3(){
+            
+           String recipient;
+           String content;
+           String flag;
+           
+        //test data 3
+        recipient = addToArray(recipient, "+278344845647");
+        content =  addToArray (content, "Yohoooo, I am at your gate");
+        flag = addToArray(flag, "Disregard");
+        
+        }
+        
+        public void testData4(){
+           String recipient;
+           String content;
+           String flag;
+           
+        // test data 4
+        recipient = addToArray(recipient, "0838884567");
+        content = addToArray(content, "it is dinner time!");
+        flag = addToArray(flag, "sent");
+        
+        }
+        
+          public void testData5(){
+              
+            String recipient;
+           String content;
+           String flag;
+           
+        // test data 5
+        recipient = addToArray(recipient,"+2738884567");
+        content = addToArray(content, "Ok, I am leaving without you.");
+        flag = addToArray(flag,"Stored");
+        
+        
+        public static void testSentMessage(){
+            
+            //Test 1 Check messages
+            assertEquals("Did you get the cake?",MessageInfo.message[0]);
+            assertEquals("It is dinner time!", MessagesInfo.message[2]);
+            assertEquals(4, MessagesInfo.message.length);
+        }
+        public void testDisplayMessage(){
+            
+            //Test 2 Display message
+            String expected = "Where are you? You are late! Ihave asked you to be on time.";
+            String actual = MessageInfo.getLongStoredMessages();
+            assertEquals(expected, actual);
+        }
+        public void testSearchForMessageID(){
+            //Test 3 Search for messageID
+            String expected = "It is dinner time!";
+            String actual = MessagesInfo.searchMessagesByID("MSG004");
+            assertEquals(expected, actual);
+        }
+            
+        
